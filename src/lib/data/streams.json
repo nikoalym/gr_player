@@ -1,7 +1,7 @@
 {
-  "lastUpdated": "2026-12-08T17:57:44.772Z",
+  "lastUpdated": "2026-12-09T20:21:52.211Z",
   "totalStreams": 57,
-  "enabledStreams": 48,
+  "enabledStreams": 43,
   "streams": [
     {
       "name": "Acheloos TV (576p)",
@@ -59,11 +59,6 @@
       "enabled": true
     },
     {
-      "name": "Choice (1080p)",
-      "url": "https://eu1.streams.gr:8081/choicetv/index.m3u8",
-      "enabled": true
-    },
-    {
       "name": "Corfu Channel (720p)",
       "url": "https://itv.streams.ovh:1936/corfuchannel/corfuchannel/playlist.m3u8",
       "enabled": true
@@ -71,11 +66,6 @@
     {
       "name": "Ecclesia TV (1080p)",
       "url": "https://liveopen.siliconweb.com/openTvLive/openEcclessia/playlist.m3u8",
-      "enabled": true
-    },
-    {
-      "name": "Egnatia TV (576p)",
-      "url": "https://video.streams.ovh:1936/egnatiatv/egnatiatv/index.m3u8",
       "enabled": true
     },
     {
@@ -104,11 +94,6 @@
       "enabled": true
     },
     {
-      "name": "Faros TV2 (480p) [Geo-blocked]",
-      "url": "https://s1.cystream.net/live/faros2/playlist.m3u8",
-      "enabled": true
-    },
-    {
       "name": "Gnomi TV (1080p)",
       "url": "https://live.streams.ovh:8081/gnomitv/index.m3u8",
       "enabled": true
@@ -134,18 +119,8 @@
       "enabled": true
     },
     {
-      "name": "Lepanto TV (1080p)",
-      "url": "https://fr.crystalweb.net:1936/lepantotv/lepantotv/playlist.m3u8",
-      "enabled": true
-    },
-    {
       "name": "Mega News (720p)",
       "url": "https://c98db5952cb54b358365984178fb898a.msvdn.net/live/S99841657/NU0xOarAMJ5X/playlist.m3u8",
-      "enabled": true
-    },
-    {
-      "name": "Messatida TV (720p)",
-      "url": "https://rtmp.streams.ovh:8081/mtv/index.m3u8",
       "enabled": true
     },
     {
@@ -254,6 +229,16 @@
       "enabled": false
     },
     {
+      "name": "Choice (1080p)",
+      "url": "https://eu1.streams.gr:8081/choicetv/index.m3u8",
+      "enabled": false
+    },
+    {
+      "name": "Egnatia TV (576p)",
+      "url": "https://video.streams.ovh:1936/egnatiatv/egnatiatv/index.m3u8",
+      "enabled": false
+    },
+    {
       "name": "ERT Cosmos (1080p)",
       "url": "https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERTCosmos/default/index.m3u8",
       "enabled": false
@@ -269,8 +254,23 @@
       "enabled": false
     },
     {
+      "name": "Faros TV2 (480p) [Geo-blocked]",
+      "url": "https://s1.cystream.net/live/faros2/playlist.m3u8",
+      "enabled": false
+    },
+    {
       "name": "Hellenic Parliament TV (1080p)",
       "url": "https://ert-ucdn.broadpeak-aas.com/bpk-tv/VOULITV/default/index.m3u8",
+      "enabled": false
+    },
+    {
+      "name": "Lepanto TV (1080p)",
+      "url": "https://fr.crystalweb.net:1936/lepantotv/lepantotv/playlist.m3u8",
+      "enabled": false
+    },
+    {
+      "name": "Messatida TV (720p)",
+      "url": "https://rtmp.streams.ovh:8081/mtv/index.m3u8",
       "enabled": false
     },
     {
